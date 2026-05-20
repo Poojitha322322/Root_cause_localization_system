@@ -1,0 +1,88 @@
+[data-testid="stAppViewContainer"] {
+    background:transparent
+
+}
+
+.block-container {
+    padding-top: 0 !important;
+}
+div[data-testid="stForm"] {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    padding: 20px;
+    width: 400px;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 0px 20px 60px rgba(0,0,0,0.3);
+}
+
+/* INPUT */
+div[data-testid="stTextInput"] input {
+    
+    background-color: white !important;
+}
+/* REMOVE FORM EXTRA BOX */
+
+button {
+    background: linear-gradient(45deg, #6a5cff, #8f5bff) !important;
+    color: white !important;
+}
+@keyframes glowPulse {
+    0% {
+        box-shadow: 0 0 10px rgba(106,92,255,0.5);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(143,91,255,0.8);
+    }
+    100% {
+        box-shadow: 0 0 10px rgba(106,92,255,0.5);
+    }
+}
+
+div[data-testid="stForm"] button {
+    animation: glowPulse 2s infinite;
+}
+h1, h2 {
+    margin-top: 0px !important;
+    margin-bottom: 5px;
+    padding-top: 0px !important;
+}
+.stApp {
+    background: transparent !important;
+}
+input {
+    height: 35px !important;
+    font-size: 14px !important;
+}
+label, .stTextInput {
+    margin-bottom: 5px !important;
+}
+label {
+    margin-bottom: 2px !important;
+}
+
+
+
+/* RADIO BUTTON SPACING */
+div[data-testid="stRadio"] {
+    margin-bottom: 6px !important;
+    
+}
+
+/* BUTTON SPACING */
+div[data-testid="stForm"] button {
+    margin-top: 8px !important;
+    line-height: 1.2;
+}
+.custom-box {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    padding: 20px;
+    width: 400px;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 0px 20px 60px rgba(0,0,0,0.3);
+}
+div[data-testid="stRadio"] {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}

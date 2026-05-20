@@ -1,0 +1,180 @@
+/* ===== GLOBAL BACKGROUND ===== */
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+}
+
+/* ===== MAIN CONTAINER ===== */
+section.main > div {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0px 20px 60px rgba(0,0,0,0.2);
+}
+
+/* REMOVE INNER BLOCK STYLES */
+div[data-testid="stVerticalBlock"] {
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+h4 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+.card {
+    background: linear-gradient(135deg, #ffffff, #f3f3ff);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+/* CARD HOVER */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== BUTTONS ===== */
+.stButton button {
+    border-radius: 10px;
+    background: linear-gradient(90deg, #5f6fff, #9f4dff);
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 8px 15px;
+}
+
+.stButton button:hover {
+    background: linear-gradient(90deg, #4a5cff, #8a3fff);
+}
+
+/* ===== SIDEBAR ===== */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    padding: 20px 10px;
+}
+
+/* SIDEBAR TITLE */
+section[data-testid="stSidebar"] h1 {
+    color: white !important;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* RADIO LABEL */
+section[data-testid="stSidebar"] .stRadio > label {
+    color: rgba(255,255,255,0.7) !important;
+}
+
+/* MENU OPTIONS */
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    color: white !important;
+    display: grid !important;
+    grid-template-columns: 20px auto !important;
+    align-items: center !important;
+    column-gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    display: block;
+}
+section[data-testid="stSidebar"] div[role="radiogroup"] input[type="radio"] {
+    margin: 0 !important;
+}
+
+/* FIX TEXT */
+section[data-testid="stSidebar"] div[role="radiogroup"] label div:last-child {
+    margin: 0 !important;
+}
+
+/* SELECTED MENU */
+section[data-testid="stSidebar"] input:checked + div {
+    background:whitesmoke!important;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+/* HOVER */
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: lightskyblue;
+    cursor: pointer;
+}
+
+/* LOGOUT BUTTON */
+section[data-testid="stSidebar"] button {
+    margin-top: 20px;
+    border-radius: 10px;
+    
+    background: linear-gradient(90deg, #5f6fff, #9f4dff);
+    color: white; 
+    font-weight: bold;
+    width: 100%;
+    border: none;
+    padding: 10px;
+}
+
+section[data-testid="stSidebar"] button:hover {
+    background: #f1f1f1 !important;
+}
+
+/* ===== FILE UPLOADER ===== */
+section[data-testid="stFileUploader"] {
+    border: 2px dashed #5f6fff;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* ===== INPUT FIELDS ===== */
+div[data-testid="stNumberInput"] input {
+    border-radius: 8px !important;
+}
+
+/* ===== SUCCESS MESSAGE ===== */
+div[data-testid="stAlert"][kind="success"] {
+    background: linear-gradient(90deg, #28a745, #5dd39e) !important;
+    color: white !important;
+    border-radius: 10px;
+}
+
+/* ===== WARNING MESSAGE ===== */
+div[data-testid="stAlert"][kind="warning"] {
+    background: linear-gradient(90deg, #ffc107, #ffdd57) !important;
+    color: #333 !important;
+    border-radius: 10px;
+}
+
+/* ===== ERROR MESSAGE ===== */
+div[data-testid="stAlert"][kind="error"] {
+    background: linear-gradient(90deg, #dc3545, #ff6b6b) !important;
+    color: white !important;
+    border-radius: 10px;
+}
+
+/* ===== DATAFRAME ===== */
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ===== SLIGHT SPACING ===== */
+.block-container {
+    padding-top: 20px;
+}

@@ -1,0 +1,61 @@
+
+body {
+    background: color #111827;
+    color:#f9fafb;
+}
+
+/* Title Styling */
+h1 {
+    color: #00ffcc;
+    text-align: center;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+/* Sub headings */
+h2, h3 {
+    color:lightseagreen;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #00ffcc;
+    color:black;
+    border-radius: 20px;
+    padding: 10px 18px;
+    font-weight:bolder;
+    border:darkgreen;
+}
+
+.stButton > button:hover {
+    background-color: #00bfa6;
+    color: black;
+}
+
+/* Dataframe styling */
+.stDataFrame {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: greenyellow;
+}
+.css-1d391kg { 
+        padding: 3rem;
+    }
+
+    .sidebar .sidebar-content {
+        background-color:red;
+    }
+
+/* Cards */
+.card {
+    background-color:gold;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    color: white;
+    border: 1px solid #00ffcc;
+}
